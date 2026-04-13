@@ -1,0 +1,519 @@
+{
+  "users": [
+    {
+      "_id": { "$oid": "674a1b2c3d4e5f6a7b8c9d01" },
+      "name": "Esteban López",
+      "email": "esteban@prueba.com",
+      "password": "$2b$10$bfn9wLk4M8NzNsAtMbPFSeAxJMceSb9z8oMv76eCgj14bDENksr1.",
+      "fotoPerfil": "https://i.pravatar.cc/150?img=1",
+      "biografia": "Apasionado de los videojuegos y la tecnología. Fan de God of War desde 2005.",
+      "ubicacion": "San José, Costa Rica",
+      "fechaRegistro": { "$date": "2024-01-15T10:00:00.000Z" },
+      "rol": "usuario",
+      "estado": 1,
+      "isActive": true,
+      "privacySettings": {
+        "profile": "public",
+        "posts": "friends",
+        "friends": "friends"
+      },
+      "blockedUsers": [],
+      "failedLoginAttempts": 0,
+      "lastActivity": { "$date": "2024-12-13T10:00:00.000Z" },
+      "createdAt": { "$date": "2024-01-15T10:00:00.000Z" },
+      "updatedAt": { "$date": "2024-01-15T10:00:00.000Z" }
+    },
+    {
+      "_id": { "$oid": "674a1b2c3d4e5f6a7b8c9d02" },
+      "name": "Gael Martínez",
+      "email": "gael@prueba.com",
+      "password": "$2b$10$bfn9wLk4M8NzNsAtMbPFSeAxJMceSb9z8oMv76eCgj14bDENksr1.",
+      "fotoPerfil": "https://i.pravatar.cc/150?img=2",
+      "biografia": "Desarrollador web full-stack. Siempre buscando nuevas aventuras en el mundo gamer.",
+      "ubicacion": "Heredia, Costa Rica",
+      "fechaRegistro": { "$date": "2024-01-16T11:30:00.000Z" },
+      "rol": "usuario",
+      "estado": 1,
+      "isActive": true,
+      "privacySettings": {
+        "profile": "public",
+        "posts": "public",
+        "friends": "public"
+      },
+      "blockedUsers": [],
+      "failedLoginAttempts": 0,
+      "lastActivity": { "$date": "2024-12-13T09:30:00.000Z" },
+      "createdAt": { "$date": "2024-01-16T11:30:00.000Z" },
+      "updatedAt": { "$date": "2024-01-16T11:30:00.000Z" }
+    },
+    {
+      "_id": { "$oid": "674a1b2c3d4e5f6a7b8c9d03" },
+      "name": "Alessandro Garita",
+      "email": "alessandro@prueba.com",
+      "password": "$2b$10$bfn9wLk4M8NzNsAtMbPFSeAxJMceSb9z8oMv76eCgj14bDENksr1.",
+      "fotoPerfil": "https://i.pravatar.cc/150?img=3",
+      "biografia": "Moderador de comunidades gaming. Amante de Marvel y los shooters competitivos.",
+      "ubicacion": "Cartago, Costa Rica",
+      "fechaRegistro": { "$date": "2024-01-17T09:00:00.000Z" },
+      "rol": "moderador",
+      "estado": 1,
+      "isActive": true,
+      "privacySettings": {
+        "profile": "public",
+        "posts": "friends",
+        "friends": "friends"
+      },
+      "blockedUsers": [],
+      "failedLoginAttempts": 0,
+      "lastActivity": { "$date": "2024-12-13T08:45:00.000Z" },
+      "createdAt": { "$date": "2024-01-17T09:00:00.000Z" },
+      "updatedAt": { "$date": "2024-01-17T09:00:00.000Z" }
+    },
+    {
+      "_id": { "$oid": "674a1b2c3d4e5f6a7b8c9d04" },
+      "name": "Admin Sistema",
+      "email": "admin@prueba.com",
+      "password": "$2b$10$bfn9wLk4M8NzNsAtMbPFSeAxJMceSb9z8oMv76eCgj14bDENksr1.",
+      "fotoPerfil": "https://i.pravatar.cc/150?img=4",
+      "biografia": "Administrador principal de Tribus. Manteniendo la comunidad segura y activa.",
+      "ubicacion": "Alajuela, Costa Rica",
+      "fechaRegistro": { "$date": "2024-01-01T08:00:00.000Z" },
+      "rol": "admin",
+      "estado": 1,
+      "isActive": true,
+      "privacySettings": {
+        "profile": "public",
+        "posts": "public",
+        "friends": "public"
+      },
+      "blockedUsers": [],
+      "failedLoginAttempts": 0,
+      "lastActivity": { "$date": "2024-12-13T07:00:00.000Z" },
+      "createdAt": { "$date": "2024-01-01T08:00:00.000Z" },
+      "updatedAt": { "$date": "2024-01-01T08:00:00.000Z" }
+    }
+  ],
+  "comunidades": [
+    {
+      "_id": { "$oid": "674a1b2c3d4e5f6a7b8c9e01" },
+      "nombre": "God Of War",
+      "descripcion": "Para los fans de la saga God Of War.",
+      "banner": "https://i.pravatar.cc/300?img=10",
+      "categoria": "Videojuegos",
+      "etiquetas": ["gow", "playstation", "accion"],
+      "visibilidad": "publica",
+      "reglas": "Respeta a los demás miembros",
+      "idCreador": { "$oid": "674a1b2c3d4e5f6a7b8c9d01" },
+      "fechaCreacion": { "$date": "2024-02-01T12:00:00.000Z" },
+      "createdAt": { "$date": "2024-02-01T12:00:00.000Z" },
+      "updatedAt": { "$date": "2024-02-01T12:00:00.000Z" }
+    },
+    {
+      "_id": { "$oid": "674a1b2c3d4e5f6a7b8c9e02" },
+      "nombre": "GTA 6",
+      "descripcion": "A quienes esperan el juego con ansias.",
+      "banner": "https://i.pravatar.cc/300?img=11",
+      "categoria": "Videojuegos",
+      "etiquetas": ["gta", "rockstargames", "accion-aventura"],
+      "visibilidad": "publica",
+      "reglas": "No spam, respeta opiniones",
+      "idCreador": { "$oid": "674a1b2c3d4e5f6a7b8c9d03" },
+      "fechaCreacion": { "$date": "2024-02-05T14:30:00.000Z" },
+      "createdAt": { "$date": "2024-02-05T14:30:00.000Z" },
+      "updatedAt": { "$date": "2024-02-05T14:30:00.000Z" }
+    },
+    {
+      "_id": { "$oid": "674a1b2c3d4e5f6a7b8c9e03" },
+      "nombre": "Marvel Rivals",
+      "descripcion": "Para los fanáticos de Marvel y sus personajes.",
+      "banner": "https://i.pravatar.cc/300?img=12",
+      "categoria": "Videojuegos",
+      "etiquetas": ["marvel", "fps", "moba"],
+      "visibilidad": "publica",
+      "reglas": "Aprecia el trabajo de los creadores",
+      "idCreador": { "$oid": "674a1b2c3d4e5f6a7b8c9d02" },
+      "fechaCreacion": { "$date": "2024-02-10T10:00:00.000Z" },
+      "createdAt": { "$date": "2024-02-10T10:00:00.000Z" },
+      "updatedAt": { "$date": "2024-02-10T10:00:00.000Z" }
+    }
+  ],
+  "miembros": [
+    {
+      "_id": { "$oid": "674a1b2c3d4e5f6a7b8c9f01" },
+      "idUsuario": { "$oid": "674a1b2c3d4e5f6a7b8c9d01" },
+      "idComunidad": { "$oid": "674a1b2c3d4e5f6a7b8c9e01" },
+      "fechaIngreso": { "$date": "2024-02-01T12:30:00.000Z" },
+      "rolComunidad": "admin",
+      "nombreRolPersonalizado": "Fundador",
+      "permisos": {
+        "puedePublicar": true,
+        "puedeComentary": true,
+        "puedeEliminarPublicaciones": true,
+        "puedeSuspenderUsuarios": true,
+        "puedeExpulsarUsuarios": true,
+        "puedeAsignarRoles": true,
+        "puedeEditarComunidad": true
+      },
+      "estado": 1,
+      "createdAt": { "$date": "2024-02-01T12:30:00.000Z" },
+      "updatedAt": { "$date": "2024-02-01T12:30:00.000Z" }
+    },
+    {
+      "_id": { "$oid": "674a1b2c3d4e5f6a7b8c9f02" },
+      "idUsuario": { "$oid": "674a1b2c3d4e5f6a7b8c9d02" },
+      "idComunidad": { "$oid": "674a1b2c3d4e5f6a7b8c9e01" },
+      "fechaIngreso": { "$date": "2024-02-02T15:00:00.000Z" },
+      "rolComunidad": "miembro",
+      "nombreRolPersonalizado": "Guerrero Espartano",
+      "permisos": {
+        "puedePublicar": true,
+        "puedeComentary": true,
+        "puedeEliminarPublicaciones": false,
+        "puedeSuspenderUsuarios": false,
+        "puedeExpulsarUsuarios": false,
+        "puedeAsignarRoles": false,
+        "puedeEditarComunidad": false
+      },
+      "estado": 1,
+      "createdAt": { "$date": "2024-02-02T15:00:00.000Z" },
+      "updatedAt": { "$date": "2024-02-02T15:00:00.000Z" }
+    },
+    {
+      "_id": { "$oid": "674a1b2c3d4e5f6a7b8c9f03" },
+      "idUsuario": { "$oid": "674a1b2c3d4e5f6a7b8c9d03" },
+      "idComunidad": { "$oid": "674a1b2c3d4e5f6a7b8c9e02" },
+      "fechaIngreso": { "$date": "2024-02-06T09:00:00.000Z" },
+      "rolComunidad": "moderador",
+      "nombreRolPersonalizado": "Guardia de Vice City",
+      "permisos": {
+        "puedePublicar": true,
+        "puedeComentary": true,
+        "puedeEliminarPublicaciones": true,
+        "puedeSuspenderUsuarios": true,
+        "puedeExpulsarUsuarios": false,
+        "puedeAsignarRoles": false,
+        "puedeEditarComunidad": false
+      },
+      "estado": 1,
+      "createdAt": { "$date": "2024-02-06T09:00:00.000Z" },
+      "updatedAt": { "$date": "2024-02-06T09:00:00.000Z" }
+    },
+    {
+      "_id": { "$oid": "674a1b2c3d4e5f6a7b8c9f04" },
+      "idUsuario": { "$oid": "674a1b2c3d4e5f6a7b8c9d01" },
+      "idComunidad": { "$oid": "674a1b2c3d4e5f6a7b8c9e02" },
+      "fechaIngreso": { "$date": "2024-02-08T11:00:00.000Z" },
+      "rolComunidad": "miembro",
+      "permisos": {
+        "puedePublicar": true,
+        "puedeComentary": true,
+        "puedeEliminarPublicaciones": false,
+        "puedeSuspenderUsuarios": false,
+        "puedeExpulsarUsuarios": false,
+        "puedeAsignarRoles": false,
+        "puedeEditarComunidad": false
+      },
+      "estado": 1,
+      "createdAt": { "$date": "2024-02-08T11:00:00.000Z" },
+      "updatedAt": { "$date": "2024-02-08T11:00:00.000Z" }
+    }
+  ],
+  "publicaciones": [
+    {
+      "_id": { "$oid": "674a1b2c3d4e5f6a7b8ca001" },
+      "contenido": "¡Hola a todos! Soy nueva en esta comunidad. ¿Qué juegos recomiendan para empezar?",
+      "imagen": null,
+      "fecha": { "$date": "2024-02-15T16:00:00.000Z" },
+      "idAutor": { "$oid": "674a1b2c3d4e5f6a7b8c9d01" },
+      "idComunidad": { "$oid": "674a1b2c3d4e5f6a7b8c9e01" },
+      "eliminadoPor": "",
+      "privacidad": "publico",
+      "createdAt": { "$date": "2024-02-15T16:00:00.000Z" },
+      "updatedAt": { "$date": "2024-02-15T16:00:00.000Z" }
+    },
+    {
+      "_id": { "$oid": "674a1b2c3d4e5f6a7b8ca002" },
+      "contenido": "Acabo de terminar The Last of Us Part II. ¡Qué experiencia increíble! 😭",
+      "imagen": null,
+      "fecha": { "$date": "2024-02-16T10:30:00.000Z" },
+      "idAutor": { "$oid": "674a1b2c3d4e5f6a7b8c9d02" },
+      "idComunidad": { "$oid": "674a1b2c3d4e5f6a7b8c9e01" },
+      "eliminadoPor": "",
+      "privacidad": "publico",
+      "createdAt": { "$date": "2024-02-16T10:30:00.000Z" },
+      "updatedAt": { "$date": "2024-02-16T10:30:00.000Z" }
+    },
+    {
+      "_id": { "$oid": "674a1b2c3d4e5f6a7b8ca003" },
+      "contenido": "¿Alguien sabe cómo optimizar consultas en MongoDB? Tengo problemas de performance.",
+      "imagen": null,
+      "fecha": { "$date": "2024-02-17T14:00:00.000Z" },
+      "idAutor": { "$oid": "674a1b2c3d4e5f6a7b8c9d03" },
+      "idComunidad": { "$oid": "674a1b2c3d4e5f6a7b8c9e02" },
+      "eliminadoPor": "",
+      "privacidad": "amigos",
+      "createdAt": { "$date": "2024-02-17T14:00:00.000Z" },
+      "updatedAt": { "$date": "2024-02-17T14:00:00.000Z" }
+    }
+  ],
+  "comentarios": [
+    {
+      "_id": { "$oid": "674a1b2c3d4e5f6a7b8cb001" },
+      "texto": "Te recomiendo The Witcher 3, es un juegazo!",
+      "fecha": { "$date": "2024-02-15T16:30:00.000Z" },
+      "idAutor": { "$oid": "674a1b2c3d4e5f6a7b8c9d02" },
+      "idPublicacion": { "$oid": "674a1b2c3d4e5f6a7b8ca001" },
+      "eliminadoPor": "",
+      "idparent": null,
+      "createdAt": { "$date": "2024-02-15T16:30:00.000Z" },
+      "updatedAt": { "$date": "2024-02-15T16:30:00.000Z" }
+    },
+    {
+      "_id": { "$oid": "674a1b2c3d4e5f6a7b8cb002" },
+      "texto": "También Hollow Knight si te gustan los metroidvania!",
+      "fecha": { "$date": "2024-02-15T17:00:00.000Z" },
+      "idAutor": { "$oid": "674a1b2c3d4e5f6a7b8c9d03" },
+      "idPublicacion": { "$oid": "674a1b2c3d4e5f6a7b8ca001" },
+      "eliminadoPor": "",
+      "idparent": null,
+      "createdAt": { "$date": "2024-02-15T17:00:00.000Z" },
+      "updatedAt": { "$date": "2024-02-15T17:00:00.000Z" }
+    },
+    {
+      "_id": { "$oid": "674a1b2c3d4e5f6a7b8cb003" },
+      "texto": "¡Totalmente de acuerdo! Es una obra maestra.",
+      "fecha": { "$date": "2024-02-16T11:00:00.000Z" },
+      "idAutor": { "$oid": "674a1b2c3d4e5f6a7b8c9d01" },
+      "idPublicacion": { "$oid": "674a1b2c3d4e5f6a7b8ca002" },
+      "eliminadoPor": "",
+      "idparent": null,
+      "createdAt": { "$date": "2024-02-16T11:00:00.000Z" },
+      "updatedAt": { "$date": "2024-02-16T11:00:00.000Z" }
+    },
+    {
+      "_id": { "$oid": "674a1b2c3d4e5f6a7b8cb004" },
+      "texto": "Usa índices en los campos que consultas frecuentemente. También considera aggregation pipeline.",
+      "fecha": { "$date": "2024-02-17T14:30:00.000Z" },
+      "idAutor": { "$oid": "674a1b2c3d4e5f6a7b8c9d01" },
+      "idPublicacion": { "$oid": "674a1b2c3d4e5f6a7b8ca003" },
+      "eliminadoPor": "",
+      "idparent": null,
+      "createdAt": { "$date": "2024-02-17T14:30:00.000Z" },
+      "updatedAt": { "$date": "2024-02-17T14:30:00.000Z" }
+    }
+  ],
+  "reacciones": [
+    {
+      "_id": { "$oid": "674a1b2c3d4e5f6a7b8cc001" },
+      "tipoReaccion": "like",
+      "idPublicacion": { "$oid": "674a1b2c3d4e5f6a7b8ca001" },
+      "idUsuario": "674a1b2c3d4e5f6a7b8c9d02",
+      "idComentario": null,
+      "createdAt": { "$date": "2024-02-15T16:15:00.000Z" },
+      "updatedAt": { "$date": "2024-02-15T16:15:00.000Z" }
+    },
+    {
+      "_id": { "$oid": "674a1b2c3d4e5f6a7b8cc002" },
+      "tipoReaccion": "love",
+      "idPublicacion": { "$oid": "674a1b2c3d4e5f6a7b8ca002" },
+      "idUsuario": "674a1b2c3d4e5f6a7b8c9d01",
+      "idComentario": null,
+      "createdAt": { "$date": "2024-02-16T10:45:00.000Z" },
+      "updatedAt": { "$date": "2024-02-16T10:45:00.000Z" }
+    },
+    {
+      "_id": { "$oid": "674a1b2c3d4e5f6a7b8cc003" },
+      "tipoReaccion": "like",
+      "idPublicacion": { "$oid": "674a1b2c3d4e5f6a7b8ca003" },
+      "idUsuario": "674a1b2c3d4e5f6a7b8c9d02",
+      "idComentario": null,
+      "createdAt": { "$date": "2024-02-17T14:15:00.000Z" },
+      "updatedAt": { "$date": "2024-02-17T14:15:00.000Z" }
+    }
+  ],
+  "amistades": [
+    {
+      "_id": { "$oid": "674a1b2c3d4e5f6a7b8cd001" },
+      "idUsuarioA": { "$oid": "674a1b2c3d4e5f6a7b8c9d01" },
+      "idUsuarioB": { "$oid": "674a1b2c3d4e5f6a7b8c9d02" },
+      "activo": true,
+      "createdAt": { "$date": "2024-02-05T12:00:00.000Z" },
+      "updatedAt": { "$date": "2024-02-05T12:00:00.000Z" }
+    },
+    {
+      "_id": { "$oid": "674a1b2c3d4e5f6a7b8cd002" },
+      "idUsuarioA": { "$oid": "674a1b2c3d4e5f6a7b8c9d01" },
+      "idUsuarioB": { "$oid": "674a1b2c3d4e5f6a7b8c9d03" },
+      "activo": true,
+      "createdAt": { "$date": "2024-02-08T15:30:00.000Z" },
+      "updatedAt": { "$date": "2024-02-08T15:30:00.000Z" }
+    }
+  ],
+  "notificaciones": [
+    {
+      "_id": { "$oid": "674a1b2c3d4e5f6a7b8ce001" },
+      "texto": "Esteban López te ha enviado una solicitud de amistad",
+      "tipo": "friend_request",
+      "fecha": { "$date": "2024-02-04T10:00:00.000Z" },
+      "leida": true,
+      "idUsuarioDestino": { "$oid": "674a1b2c3d4e5f6a7b8c9d02" },
+      "idSender": { "$oid": "674a1b2c3d4e5f6a7b8c9d01" },
+      "idPublicacion": null,
+      "idComentario": null,
+      "urlDestino": "/app/amistades",
+      "meta": {},
+      "createdAt": { "$date": "2024-02-04T10:00:00.000Z" },
+      "updatedAt": { "$date": "2024-02-05T12:00:00.000Z" }
+    },
+    {
+      "_id": { "$oid": "674a1b2c3d4e5f6a7b8ce002" },
+      "texto": "Gael Martínez ha comentado en tu publicación",
+      "tipo": "comment",
+      "fecha": { "$date": "2024-02-15T16:30:00.000Z" },
+      "leida": false,
+      "idUsuarioDestino": { "$oid": "674a1b2c3d4e5f6a7b8c9d01" },
+      "idSender": { "$oid": "674a1b2c3d4e5f6a7b8c9d02" },
+      "idPublicacion": { "$oid": "674a1b2c3d4e5f6a7b8ca001" },
+      "idComentario": { "$oid": "674a1b2c3d4e5f6a7b8cb001" },
+      "urlDestino": "/app/feed",
+      "meta": {},
+      "createdAt": { "$date": "2024-02-15T16:30:00.000Z" },
+      "updatedAt": { "$date": "2024-02-15T16:30:00.000Z" }
+    },
+    {
+      "_id": { "$oid": "674a1b2c3d4e5f6a7b8ce003" },
+      "texto": "Te han agregado como moderador de Marvel Rivals",
+      "tipo": "custom",
+      "fecha": { "$date": "2024-02-06T09:00:00.000Z" },
+      "leida": true,
+      "idUsuarioDestino": { "$oid": "674a1b2c3d4e5f6a7b8c9d03" },
+      "idSender": { "$oid": "674a1b2c3d4e5f6a7b8c9d02" },
+      "idPublicacion": null,
+      "idComentario": null,
+      "urlDestino": "/app/comunidades/674a1b2c3d4e5f6a7b8c9e03",
+      "meta": { "comunidadId": "674a1b2c3d4e5f6a7b8c9e03", "rol": "moderador" },
+      "createdAt": { "$date": "2024-02-06T09:00:00.000Z" },
+      "updatedAt": { "$date": "2024-02-06T10:00:00.000Z" }
+    }
+  ],
+  "solicitudamistades": [
+    {
+      "_id": { "$oid": "674a1b2c3d4e5f6a7b8cf001" },
+      "idSolicitante": { "$oid": "674a1b2c3d4e5f6a7b8c9d02" },
+      "idUsuarioDestino": { "$oid": "674a1b2c3d4e5f6a7b8c9d03" },
+      "estado": "pendiente",
+      "idNotificacion": { "$oid": "674a1b2c3d4e5f6a7b8ce004" },
+      "createdAt": { "$date": "2024-02-18T14:00:00.000Z" },
+      "updatedAt": { "$date": "2024-02-18T14:00:00.000Z" }
+    },
+    {
+      "_id": { "$oid": "674a1b2c3d4e5f6a7b8cf002" },
+      "idSolicitante": { "$oid": "674a1b2c3d4e5f6a7b8c9d01" },
+      "idUsuarioDestino": { "$oid": "674a1b2c3d4e5f6a7b8c9d02" },
+      "estado": "aceptada",
+      "idNotificacion": { "$oid": "674a1b2c3d4e5f6a7b8ce001" },
+      "createdAt": { "$date": "2024-02-04T10:00:00.000Z" },
+      "updatedAt": { "$date": "2024-02-05T12:00:00.000Z" }
+    }
+  ],
+  "seguimientos": [
+    {
+      "_id": { "$oid": "674a1b2c3d4e5f6a7b8d1001" },
+      "idSeguidor": { "$oid": "674a1b2c3d4e5f6a7b8c9d01" },
+      "idSeguido": { "$oid": "674a1b2c3d4e5f6a7b8c9d02" },
+      "fechaSeguimiento": { "$date": "2024-02-05T13:00:00.000Z" },
+      "createdAt": { "$date": "2024-02-05T13:00:00.000Z" },
+      "updatedAt": { "$date": "2024-02-05T13:00:00.000Z" }
+    },
+    {
+      "_id": { "$oid": "674a1b2c3d4e5f6a7b8d1002" },
+      "idSeguidor": { "$oid": "674a1b2c3d4e5f6a7b8c9d01" },
+      "idSeguido": { "$oid": "674a1b2c3d4e5f6a7b8c9d03" },
+      "fechaSeguimiento": { "$date": "2024-02-08T16:00:00.000Z" },
+      "createdAt": { "$date": "2024-02-08T16:00:00.000Z" },
+      "updatedAt": { "$date": "2024-02-08T16:00:00.000Z" }
+    },
+    {
+      "_id": { "$oid": "674a1b2c3d4e5f6a7b8d1003" },
+      "idSeguidor": { "$oid": "674a1b2c3d4e5f6a7b8c9d02" },
+      "idSeguido": { "$oid": "674a1b2c3d4e5f6a7b8c9d01" },
+      "fechaSeguimiento": { "$date": "2024-02-06T10:30:00.000Z" },
+      "createdAt": { "$date": "2024-02-06T10:30:00.000Z" },
+      "updatedAt": { "$date": "2024-02-06T10:30:00.000Z" }
+    },
+    {
+      "_id": { "$oid": "674a1b2c3d4e5f6a7b8d1004" },
+      "idSeguidor": { "$oid": "674a1b2c3d4e5f6a7b8c9d02" },
+      "idSeguido": { "$oid": "674a1b2c3d4e5f6a7b8c9d03" },
+      "fechaSeguimiento": { "$date": "2024-02-10T14:00:00.000Z" },
+      "createdAt": { "$date": "2024-02-10T14:00:00.000Z" },
+      "updatedAt": { "$date": "2024-02-10T14:00:00.000Z" }
+    },
+    {
+      "_id": { "$oid": "674a1b2c3d4e5f6a7b8d1005" },
+      "idSeguidor": { "$oid": "674a1b2c3d4e5f6a7b8c9d03" },
+      "idSeguido": { "$oid": "674a1b2c3d4e5f6a7b8c9d02" },
+      "fechaSeguimiento": { "$date": "2024-02-12T09:00:00.000Z" },
+      "createdAt": { "$date": "2024-02-12T09:00:00.000Z" },
+      "updatedAt": { "$date": "2024-02-12T09:00:00.000Z" }
+    },
+    {
+      "_id": { "$oid": "674a1b2c3d4e5f6a7b8d1006" },
+      "idSeguidor": { "$oid": "674a1b2c3d4e5f6a7b8c9d04" },
+      "idSeguido": { "$oid": "674a1b2c3d4e5f6a7b8c9d01" },
+      "fechaSeguimiento": { "$date": "2024-02-03T11:00:00.000Z" },
+      "createdAt": { "$date": "2024-02-03T11:00:00.000Z" },
+      "updatedAt": { "$date": "2024-02-03T11:00:00.000Z" }
+    },
+    {
+      "_id": { "$oid": "674a1b2c3d4e5f6a7b8d1007" },
+      "idSeguidor": { "$oid": "674a1b2c3d4e5f6a7b8c9d04" },
+      "idSeguido": { "$oid": "674a1b2c3d4e5f6a7b8c9d02" },
+      "fechaSeguimiento": { "$date": "2024-02-03T11:30:00.000Z" },
+      "createdAt": { "$date": "2024-02-03T11:30:00.000Z" },
+      "updatedAt": { "$date": "2024-02-03T11:30:00.000Z" }
+    }
+  ],
+  "reportes": [
+    {
+      "_id": { "$oid": "674a1b2c3d4e5f6a7b8d0001" },
+      "idPublicacion": { "$oid": "674a1b2c3d4e5f6a7b8ca002" },
+      "idUsuario": { "$oid": "674a1b2c3d4e5f6a7b8c9d03" },
+      "reporte": "Contiene spoilers sin advertencia",
+      "estado": "pendiente",
+      "fechaReporte": { "$date": "2024-02-16T12:00:00.000Z" },
+      "createdAt": { "$date": "2024-02-16T12:00:00.000Z" },
+      "updatedAt": { "$date": "2024-02-16T12:00:00.000Z" }
+    },
+    {
+      "_id": { "$oid": "674a1b2c3d4e5f6a7b8d0002" },
+      "idPublicacion": { "$oid": "674a1b2c3d4e5f6a7b8ca001" },
+      "idUsuario": { "$oid": "674a1b2c3d4e5f6a7b8c9d02" },
+      "reporte": "Contenido inapropiado",
+      "estado": "en_revision",
+      "fechaReporte": { "$date": "2024-11-10T08:00:00.000Z" },
+      "fechaRevision": { "$date": "2024-12-12T14:30:00.000Z" },
+      "revisadoPor": { "$oid": "674a1b2c3d4e5f6a7b8c9d04" },
+      "accionTomada": "Advertencia enviada al autor",
+      "notasModeracion": "Primera infracción, se le advirtió sobre las reglas de la comunidad",
+      "createdAt": { "$date": "2024-11-10T08:00:00.000Z" },
+      "updatedAt": { "$date": "2024-12-12T14:30:00.000Z" }
+    }
+  ],
+  "reporteusuarios": [
+    {
+      "_id": { "$oid": "674a1b2c3d4e5f6a7b8d0101" },
+      "reportedUser": { "$oid": "674a1b2c3d4e5f6a7b8c9d02" },
+      "reportingUser": { "$oid": "674a1b2c3d4e5f6a7b8c9d03" },
+      "reason": "Comportamiento ofensivo en comentarios",
+      "estado": "resuelto",
+      "fechaReporte": { "$date": "2024-12-01T10:00:00.000Z" },
+      "fechaRevision": { "$date": "2024-12-02T15:00:00.000Z" },
+      "revisadoPor": { "$oid": "674a1b2c3d4e5f6a7b8c9d04" },
+      "accionTomada": "Usuario suspendido por 7 días",
+      "notasModeracion": "Múltiples reportes confirmados. Suspensión temporal aplicada.",
+      "createdAt": { "$date": "2024-12-01T10:00:00.000Z" },
+      "updatedAt": { "$date": "2024-12-02T15:00:00.000Z" }
+    }
+  ]
+}
