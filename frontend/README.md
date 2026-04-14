@@ -1,93 +1,110 @@
-# Tribus - Frontend Integrado
+# Tribus — Frontend
 
-Este proyecto integra los componentes de **Pantalla-inicio** y **Comunidades** en un solo proyecto React con Vite.
+React single-page application for the Tribus social network. This is a **rudimentary client** built primarily to exercise and demonstrate the [backend API](../backend/README.md) — it covers the core user flows but is not intended as a polished production UI.
 
-## 🚀 Estructura del Proyecto
+> **Note:** All UI labels, form placeholders, button text, and user-facing messages are in **Spanish**.
 
-```
-frontend/
-├── src/
-│   ├── components/          # Componentes compartidos
-│   │   ├── Header.jsx       # Encabezado con navegación
-│   │   ├── Sidebar.jsx      # Menú lateral hamburguesa
-│   │   └── SettingsModal.jsx # Modal de configuración de perfil
-│   ├── pages/               # Páginas principales
-│   │   ├── Home.jsx         # Página de inicio/perfil
-│   │   ├── Comunidades.jsx  # Vista de comunidades
-│   │   ├── Seguidores.jsx   # Lista de seguidores
-│   │   ├── Seguidos.jsx     # Lista de seguidos
-│   │   └── profile.css      # Estilos del perfil
-│   ├── Comunidades/         # Componente de PantallaPrincipalComunidades
-│   │   ├── PantallaPrincipalComunidades.jsx
-│   │   └── PantallaPrincipalComunidades.css
-│   ├── App.jsx              # Componente principal con rutas
-│   ├── App.css              # Estilos globales
-│   └── main.jsx             # Punto de entrada
-├── index.html
-├── package.json
-├── vite.config.js
-└── eslint.config.js
-```
-
-## 📦 Dependencias
-
-- **React 19.2.0** - Biblioteca de UI
-- **React DOM 19.2.0** - Renderizado de React
-- **React Router DOM 7.9.6** - Enrutamiento
-- **Vite 7.2.4** - Build tool y dev server
-
-## 🛠️ Instalación
+## 🚀 Getting Started
 
 ```bash
 npm install
-```
-
-## 🎯 Uso
-
-### Modo desarrollo
-```bash
 npm run dev
 ```
 
-### Build para producción
-```bash
-npm run build
+Opens at `http://localhost:5173`. The backend must be running at `http://localhost:5000`.
+
+### Available Scripts
+
+| Command | Description |
+|---------|-------------|
+| `npm run dev` | Start Vite dev server with HMR |
+| `npm run build` | Production build to `dist/` |
+| `npm run preview` | Preview the production build |
+| `npm run lint` | Run ESLint |
+
+## 🏗 Structure
+
+```
+frontend/src/
+├── main.jsx                # React 19 entry point (BrowserRouter + Bootstrap)
+├── AppLogin.jsx            # Public/private route split (/login, /register, /app/*)
+├── App.jsx                 # Main layout with Sidebar + Header, all /app/* routes
+├── App.css                 # Global styles
+├── storageMonitor.js       # Debug utility — logs sessionStorage changes with stack traces
+├── js/
+│   ├── login.js            # Centralized API client (fetch wrapper)
+│   └── useSocket.js        # Custom hook for Socket.IO connection
+├── components/
+│   ├── Header.jsx          # Top bar with search, notifications dropdown, user menu
+│   ├── Sidebar.jsx         # Left navigation (Home, Feed, Communities, Friends, etc.)
+│   ├── SearchBar.jsx       # Dropdown search for users and communities
+│   ├── PublicacionCard.jsx # Post card — reactions, comments, delete
+│   ├── PrivateRoute.jsx    # Route guard (checks sessionStorage, connects WebSocket)
+│   ├── SettingsModal.jsx   # Edit profile, change password, report user
+│   ├── UserProfileModal.jsx# User preview popup with friend/follow actions
+│   └── FriendRecommendations.jsx # Suggested users widget
+├── pages/
+│   ├── Login.jsx           # Email/password login
+│   ├── Register.jsx        # Registration form
+│   ├── ResetPassword.jsx   # Multi-step password reset
+│   ├── Home.jsx            # User feed with post creation + friend recommendations
+│   ├── Feed.jsx            # Filtered feed (all / friends / following)
+│   ├── Profile.jsx         # Current user's profile with their posts
+│   ├── UserProfilePage.jsx # Other users' profiles with friend/follow buttons
+│   ├── Amistades.jsx       # Friend requests + friend list with search
+│   ├── Seguimientos.jsx    # Unified followers/following management
+│   ├── Seguidores.jsx      # Followers view (wrapper)
+│   ├── Seguidos.jsx        # Following view (wrapper)
+│   ├── Comunidades.jsx     # Community hub with explore/create links
+│   ├── ComunidadDetalle.jsx# Community detail — members, posts, join/leave
+│   ├── SearchResults.jsx   # Global search results display
+│   └── AdminPanel.jsx      # Admin moderation — users, posts, reports
+└── Comunidades/
+    ├── CrearComunidad.jsx            # Community creation form
+    └── PantallaPrincipalComunidades.jsx # Community dashboard (my / created / all)
 ```
 
-### Preview del build
-```bash
-npm run preview
-```
+## 🗺 Routes
 
-## 🗺️ Rutas Disponibles
+### Public Routes
 
-- `/` - Página de inicio (Perfil del usuario)
-- `/comunidades` - Vista de comunidades
-- `/comunidades-principal` - Pantalla principal de comunidades (componente completo)
-- `/seguidores` - Lista de seguidores
-- `/seguidos` - Usuarios seguidos
+| Path | Page | Description |
+|------|------|-------------|
+| `/login` | Login | Email + password authentication |
+| `/register` | Register | New account creation |
+| `/reset-password` | ResetPassword | Token-based password reset |
 
-## 🎨 Características
+### Protected Routes (`/app/*`)
 
-- ✅ Diseño responsivo con degradado de fondo
-- ✅ Menú hamburguesa animado
-- ✅ Header fijo con navegación
-- ✅ Modal de configuración de perfil
-- ✅ Sistema de rutas con React Router
-- ✅ Integración de dos proyectos en uno solo
+All routes below require an active session in `sessionStorage`.
 
-## 🔧 Integración Realizada
+| Path | Page | Description |
+|------|------|-------------|
+| `/app/` | Home | Personal feed with post creation |
+| `/app/feed` | Feed | Filtered feed (all / friends / following) |
+| `/app/perfil` | Profile | Current user's profile |
+| `/app/usuario/:id` | UserProfilePage | View another user's profile |
+| `/app/amistades` | Amistades | Friend requests and friend list |
+| `/app/seguidores` | Seguidores | Followers list |
+| `/app/seguidos` | Seguidos | Following list |
+| `/app/comunidades` | Comunidades | Community hub |
+| `/app/comunidades/:id` | ComunidadDetalle | Community detail page |
+| `/app/comunidades-principal` | PantallaPrincipalComunidades | Community dashboard |
+| `/app/comunidades/crear` | CrearComunidad | Create a new community |
+| `/app/buscar` | SearchResults | Search results |
+| `/app/admin` | AdminPanel | Admin moderation panel |
 
-Este proyecto combina:
+## 🔌 Real-Time Notifications
 
-1. **Pantalla-inicio/red-social**: Componentes de Header, Sidebar, SettingsModal y páginas de usuario
-2. **Comunidades**: Componente PantallaPrincipalComunidades con su diseño completo
+The `useSocket` hook connects to the backend Socket.IO server and registers the current user. The `Header` component listens for `nuevaNotificacion` events and updates the notification dropdown in real time.
 
-Ambos proyectos se han integrado manteniendo sus estilos y funcionalidades originales.
+## 🧰 Tech Stack
 
-## 📝 Notas
-
-- Los estilos utilizan variables CSS para mantener consistencia
-- El diseño incluye un gradiente de fondo: `#3C0A3E → #7A1E52 → #D94B6B`
-- Los componentes están optimizados para React 19
-- Se utiliza ESLint para mantener la calidad del código
+| Technology | Version | Purpose |
+|-----------|---------|---------|
+| React | 19 | UI library |
+| Vite | 7 | Build tool and dev server |
+| React Router | 7 | Client-side routing |
+| Bootstrap | 5 | CSS framework |
+| axios | Latest | HTTP client |
+| Socket.IO Client | 4 | Real-time WebSocket connection |
